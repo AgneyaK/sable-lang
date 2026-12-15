@@ -83,7 +83,7 @@ error: mismatched types: expected float, found int
 Requires Node.js 22.18 or newer (Node runs the TypeScript sources directly, so there is no build step).
 
 ```sh
-git clone https://github.com/nidscode/sable-lang.git
+git clone https://github.com/AgneyaK/sable-lang.git
 cd sable-lang
 npm install            # dev tools only: TypeScript for type-checking
 node src/cli.ts run examples/tour.sb
